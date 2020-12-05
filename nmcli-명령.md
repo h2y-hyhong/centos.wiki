@@ -15,7 +15,7 @@
 
 네트워드 연결 생성
 ```
-# nmcli con add <con-name> type ethernet ifname <name>
+# nmcli con add con-name <name> type ethernet ifname <name>
 ```
 
 네트워크 연결 삭제
