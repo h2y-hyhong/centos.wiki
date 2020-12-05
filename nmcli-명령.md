@@ -1,3 +1,9 @@
+네트워크 종료 
+# nmcli networking off
+
+네트워크 시작
+# nmcli networking on
+
 네트워크 설정 확인
 ```
 # nmcli con show
